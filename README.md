@@ -5,7 +5,7 @@
 
 **OpenGrab** est une application Android personnelle en **Kotlin + Jetpack Compose** qui reprend les fonctions clés d'un téléchargeur de médias type SnapTube, reconstruite **de zéro (clean-room)** : aucune ligne de code, aucun asset, aucun logo, aucune marque, aucun endpoint et aucun SDK de l'original.
 
-> **Télécharger l'APK :** [dernière version dans les Releases](https://github.com/abdokhaldi679-eng/OpenGrab/releases/latest) → `OpenGrab-release.apk`.
+> **Télécharger l'APK :** [dernière version dans les Releases](https://github.com/abdokhaldi679-eng/OpenGrab/releases/latest) → `OpenGrab-release.apk` ([lien direct v1.0.0](https://github.com/abdokhaldi679-eng/OpenGrab/releases/download/v1.0.0/OpenGrab-release.apk)).
 
 ## Fonctionnalités
 
@@ -138,8 +138,8 @@ APK produits :
 
 - **Backend** : `GET /health` OK ; `POST /api/info` testé sur YouTube (16 formats vidéo, 5 formats audio, réponse en ~4,7 s) et erreur 422 explicite sur lien invalide.
 - **APK** : `app.opengrab` v1.0.0 (versionCode 1), minSdk 24, targetSdk 35, compileSdk 35, signature APK v2 vérifiée.
-  - `OpenGrab-debug.apk` : ~13,6 Mo (non minifié).
-  - `OpenGrab-release.apk` : ~2,5 Mo (R8 + réduction des ressources).
+  - `OpenGrab-debug.apk` : ~13,6 Mo (non minifié) — SHA-256 `A57049E7DD2B97D4971CFCCDF42B00435D74E38484170700258B25D0F24E0450`.
+  - `OpenGrab-release.apk` : ~2,5 Mo (R8 + réduction des ressources) — SHA-256 `E73200F32F002D4C496CCCC3C706D087C0E41AAB671A8E5991D396FA6B73769F`.
 - Le build final `assembleDebug assembleRelease` passe sans erreur.
 
 ## 7. Légal et éthique
