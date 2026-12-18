@@ -1,0 +1,32 @@
+feature,area,priority,original,clone,notes
+Coller un lien et analyser ses formats,extraction,must,yes,yes,Onglet Accueil -> POST /api/info via backend yt-dlp
+Choisir la qualité vidéo,extraction,must,yes,yes,Liste des formats vidéo triée par résolution
+Choisir un format audio seul,extraction,must,yes,yes,Liste des formats audio triée par débit
+Télécharger en arrière-plan avec notification,downloads,must,yes,yes,Android DownloadManager + progression dans l'app
+Bibliothèque des téléchargements (ouvrir/partager/supprimer),library,must,yes,yes,Onglet Téléchargements
+Lecteur vidéo intégré,playback,must,yes,yes,Media3 ExoPlayer (lecture locale)
+Historique des analyses,extraction,should,yes,yes,Table SQLite history + liste Accueil
+Navigateur intégré multi-sites,discovery,should,yes,no,Renvoyé à une v2 (WebView + interception)
+Recherche multi-plateformes,discovery,could,yes,no,Non nécessaire pour le cœur
+Raccourcis de sites (speed dial),discovery,could,yes,no,full_sites.json non réutilisé
+Sauvegarde des statuts WhatsApp,utility,should,yes,yes,Onglet Statuts + permission tous fichiers
+Convertisseur M4A -> MP3,audio,could,yes,no,Nécessite ffmpeg ; v2
+Lecteur audio / lecture en arrière-plan,playback,should,yes,no,Le lecteur lit l'audio ; file/notification en v2
+Picture-in-Picture,playback,could,yes,no,v2
+Listes de lecture / file d'attente,playback,could,yes,no,v2
+Nettoyage stockage / boost téléphone,cleaner,could,yes,skip,Hors périmètre (module tiers)
+Corbeille et restauration,library,could,yes,no,v2
+Coffre-fort (masquer des médias),privacy,could,yes,no,v2
+Mise à jour intégrée (self-upgrade),maintenance,could,yes,skip,Non nécessaire : distribution directe
+Compte / connexion YouTube,account,could,yes,skip,Non nécessaire au téléchargement
+Commentaires / playlists YouTube,account,could,yes,skip,Hors périmètre
+Langues multiples (85),i18n,could,yes,no,FR uniquement + libellés EN en v1
+Thème sombre,ui,should,yes,yes,Suit le thème système (Material 3)
+Choix du dossier de téléchargement,downloads,could,yes,no,Dossiers publics Movies/Music en v1
+Publicités (splash/bannière/interstitiel/récompensée),ads,skip,yes,skip,SUPPRIMÉES volontairement
+Traqueurs analytics (SensorsData/Firebase/Crashlytics),analytics,skip,yes,skip,SUPPRIMÉS — zéro télémétrie
+Backend privé SnapTube (thejeu.com/snaptube.app),backend,skip,yes,skip,Remplacé par backend libre yt-dlp auto-hébergé
+Réseau publicitaire FalconNet / falconnet.app,ads,skip,yes,skip,Non repris
+Achats / abonnement premium,monetization,skip,yes,skip,Aucune monétisation
+Support Zendesk,support,skip,yes,skip,Hors périmètre
+Contournement DRM (Netflix & co.),extraction,skip,yes,skip,Illégal — hors périmètre
